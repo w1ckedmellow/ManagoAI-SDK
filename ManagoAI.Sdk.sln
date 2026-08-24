@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ManagoAI.Sdk", "src\ManagoAI.Sdk\ManagoAI.Sdk.csproj", "{5FE70270-1575-4129-8F29-B9B5CF4D8F9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ManagoAI.Sdk.Tests", "tests\ManagoAI.Sdk.Tests\ManagoAI.Sdk.Tests.csproj", "{F901CCCF-7C11-49B2-9CC8-00C4026B57D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5FE70270-1575-4129-8F29-B9B5CF4D8F9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FE70270-1575-4129-8F29-B9B5CF4D8F9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FE70270-1575-4129-8F29-B9B5CF4D8F9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FE70270-1575-4129-8F29-B9B5CF4D8F9C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F901CCCF-7C11-49B2-9CC8-00C4026B57D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F901CCCF-7C11-49B2-9CC8-00C4026B57D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F901CCCF-7C11-49B2-9CC8-00C4026B57D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F901CCCF-7C11-49B2-9CC8-00C4026B57D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
